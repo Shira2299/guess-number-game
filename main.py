@@ -14,7 +14,7 @@ def guess_the_number() -> None:
     max_attempts = 10
 
     print("Welcome to 'Guess the Number'!")
-    print("I'm thinking of a number between 1 and 100.")
+    print("I'm thinking of a number between 1 and 10.")
     print(f"You have {max_attempts} attempts to guess it.")
 
     while attempts < max_attempts:
