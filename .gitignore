@@ -1,0 +1,15 @@
+# Virtual Environment
+venv/
+
+# Python cache and temporary files
+__pycache__/
+*.pyc
+
+# PyInstaller build files (exe and folders)
+build/
+dist/
+*.spec
+
+# IDE settings (PyCharm / VS Code)
+.idea/
+.vscode/
